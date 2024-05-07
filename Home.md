@@ -1,4 +1,4 @@
-<center>
+<div align=center>
 
 |태그|내용|
 |---|---|
@@ -13,4 +13,4 @@
 |Rename | 파일 / 폴더명 수정|
 |Remove | 파일 삭제|
 
-</center>
+</div>
